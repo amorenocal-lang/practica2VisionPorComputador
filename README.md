@@ -31,8 +31,8 @@ Este proyecto implementa un **pipeline completo de registro de imágenes** para 
 
 1. **Clonar el repositorio:**
 ```bash
-git clone https://github.com/tu-usuario/proyecto-registro-imagenes.git
-cd proyecto-registro-imagenes
+git clone https://github.com/amorenocal-lang/proyecto-registro-imagenes/.git
+cd proyecto-registro-imagenes/
 ```
 
 2. **Crear entorno virtual:**
@@ -59,7 +59,7 @@ python -c "import cv2, numpy, matplotlib; print('✅ Instalación correcta')"
 ## 📁 Estructura del Proyecto
 
 ```
-proyecto-registro-imagenes/
+proyecto-registro-imagenes//
 ├── README.md                    # Este archivo
 ├── requirements.txt             # Dependencias del proyecto
 ├── data/
@@ -284,14 +284,16 @@ Este proyecto está bajo la Licencia MIT. Ver `LICENSE` para más detalles.
 
 ## 👥 Autores
 
-- **[Tu Nombre]** - Desarrollo principal
-- **[Email de contacto]** - Consultas y soporte
+- **Andres Felipe Moreno Calle**
+- **David Giraldo Valencia**
+- **Juan Pablo Palacio Perez**
+- **Victor Manuel Velasquez Cabeza** 
 
 ---
 
 ## 🙏 Agradecimientos
 
-- **Profesor [Nombre]** por proporcionar las imágenes del comedor
+- **Profesor Juan David Ospina Arango** por proporcionar las imágenes del comedor
 - **OpenCV Community** por las excelentes herramientas
 - **Universidad Nacional** por el apoyo académico
 
